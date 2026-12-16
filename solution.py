@@ -1,3 +1,4 @@
+
 class Solution:
     def longestValidParentheses(self, s: str) -> int:
         stack = [-1]
@@ -15,4 +16,10 @@ class Solution:
                     ans = max(ans, i - stack[-1])
 
         return ans
-      
+
+
+obj = Solution()
+
+print(obj.longestValidParentheses("(()"))
+print(obj.longestValidParentheses(")()())"))
+print(obj.longestValidParentheses(""))
